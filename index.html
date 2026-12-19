@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DEC 19 LANG - COMPLETE 2000-2026 NO SKIPS - VR 3D AI VOICE</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#02010a;color:#fff;font-family:Arial;padding:12px;transition:.5s}
+body.vr{transform:perspective(1000px) rotateY(7deg) scale(.97);background:#000}
+h1{text-align:center;font-size:22px}h1 span{color:#00ff00}
+button{padding:12px;border-radius:12px;border:0;font-weight:bold;cursor:pointer;background:#00ff00;color:#000;margin:4px}.b2{background:#ffd600}.b3{background:#ff2d78;color:#fff}.b4{background:#00e5ff;color:#000}
+.card{background:#111133cc;border:2px solid #00ff00;border-radius:16px;padding:14px;margin:10px 0}
+input[type=range]{width:100%}
+#actor{font-size:70px;text-align:center;animation:float 1.5s infinite}@keyframes float{50%{transform:translateY(-10px)}}
+#speech{background:#fff;color:#000;border-radius:12px;padding:12px;text-align:center;font-weight:bold}
+.bar{height:14px;background:#333;border-radius:20px;overflow:hidden;margin:6px 0}.fill{height:100%;background:linear-gradient(90deg,#00ff00,#ffd600);transition:.3s}
+.years{display:flex;gap:6px;overflow-x:auto;padding:8px 0}.yr{flex:0 0 62px;background:#1a1a3a;border:2px solid #333;border-radius:10px;padding:8px;text-align:center;cursor:pointer;font-weight:bold}.yr.active{background:#00ff00;color:#000;transform:scale(1.1)}
+.tabs{display:flex;gap:6px;flex-wrap:wrap}.tab{flex:1;padding:11px;background:#1a1a3a;border-radius:12px;text-align:center;cursor:pointer;font-weight:bold}.tab.active{background:#00ff00;color:#000}
+.hidden{display:none}
+table{width:100%;border-collapse:collapse;font-size:12px}th,td{border:1px solid #333;padding:6px;text-align:left}th{background:#003300}
+</style></head><body>
+<h1>📅 DEC 19 LANG - COMPLETE<br><span>2000-2026 NO SKIPS - BUO - CONFIRMED</span></h1>
+<p style="text-align:center;font-size:12px">Walang Food Monster. Walang Dec 18. 27 Years, Buo Lahat, Walang Laktaw.</p>
+
+<div style="text-align:center">
+<button onclick="speakAll()">🔊 AI VOICE: ALL YEARS</button>
+<button class="b2" onclick="toggleVR()">🥽 VR 3D</button>
+<button onclick="toggleMusic()">🎵 MUSIC</button>
+<button class="b3" onclick="speak('No skips! 2000 to 2026 complete!')">✅ CONFIRMED: NO SKIPS</button>
+</div>
+
+<div id="actor">🐶🌍📅</div>
+<div id="speech">Hi Lodi! Dec 19 lang! 2000 to 2026, buo, walang skips! Pili ka ng year!</div>
+
+<div class="card">
+<b>🎚️ SLIDER + YEARS - LAHAT MERON, WALANG LAKTAW:</b>
+<input type="range" id="slider" min="2000" max="2026" value="2026" oninput="goYear(this.value)">
+<div style="text-align:center;font-size:32px">YEAR: <span id="yearBig" style="color:#00ff00">2026</span> / 27 YEARS COMPLETE</div>
+<div class="years" id="yearsBar"></div>
+<div id="yearDetail" style="font-size:14px;line-height:1.7"></div>
+<div class="bar"><div class="fill" id="popBar" style="width:100%"></div></div>
+<div style="display:flex;gap:8px;flex-wrap:wrap">
+<button onclick="prevYear()">⬅ PREV YEAR</button>
+<button onclick="nextYear()">NEXT YEAR ➡</button>
+<button class="b2" onclick="playAllYears()">▶ PLAY ALL YEARS 2000-2026</button>
+</div>
+</div>
+
+<div class="tabs">
+<div class="tab active" onclick="show('all',this)">📋 ALL YEARS TABLE</div>
+<div class="tab" onclick="show('money',this)">💰 PERA</div>
+<div class="tab" onclick="show('liga',this)">🏆 LIGA</div>
+<div class="tab" onclick="show('life',this)">❤️ BUHAY</div>
+</div>
+
+<div id="all" class="page">
+<div class="card"><h2>📋 COMPLETE TABLE - 2000 TO 2026 - NO SKIPS - ESTIMATE</h2>
+<div id="tableWrap"></div>
+<p style="font-size:12px">Estimate lahat ha. Population galing UN / World Bank trend, Jobs / AI / Games, estimate para sa visualization. Pero trend totoo: pataas population, pataas AI, pataas AI games jobs.</p>
+</div></div>
+
+<div id="money" class="page hidden">
+<div class="card"><h2>💰 PERA - PAYAG BA AI KUMITA?</h2>
+<table>
+<tr><th>Gawa Mo</th><th>Payag Ba 2000-2026?</th><th>Bayad?</th></tr>
+<tr><td>100% Utak ng Tao</td><td>✅ OO, laging payag</td><td>MALAKI</td></tr>
+<tr><td>Utak + AI Help</td><td>✅ OO, payag 2020-2026</td><td>MALAKI DIN</td></tr>
+<tr><td>Pure AI Lang, Walang Utak</td><td>❌ HINDI / BAWAL</td><td>WALANG PERA</td></tr>
+<tr><td>AI Gamed / Nandaya</td><td>❌ BAWAL NA BAWAL</td><td>BAN + WALANG PERA</td></tr>
+</table>
+<p style="font-size:14px;line-height:1.7"><b>Formula:</b> Walang utak = walang pera. Utak + AI help + pinaghirapan = malaki bayad. Hindi gamed, trabaho yun. Sa PH: ₱500 - ₱50,000 per game. Sa Asia: mas mataas. Sa World: pinaka-malaki pero mahigpit sa label.</p>
+</div></div>
+
+<div id="liga" class="page hidden">
+<div class="card"><h2>🏆 LIGA - PH, ASIA, WORLD</h2>
+<p style="font-size:14px;line-height:1.8">
+<b>🇵🇭 PH:</b> 2000: 77M → 2026: 115M. 22% gumagamit AI tools, 4% kumikita.<br>
+<b>🌏 ASIA:</b> Japan, Korea, China, India. 28% gumagamit, 6% kumikita. Magaling sa 3D, anime, VR.<br>
+<b>🌍 WORLD:</b> USA, Europe. 30% gumagamit, 5% kumikita. USA gumawa ng AI, Europe may AI Act, kailangan label.<br>
+<b>LIGA:</b> PH Liga, Asia Liga, World Liga. Rules: Bawal pure AI lang. Kailangan may utak + pinaghirapan.
+</p>
+</div></div>
+
+<div id="life" class="page hidden">
+<div class="card"><h2>❤️ BUHAY - KUNG WALANG AI, WALANG GAMES, WALANG BUHAY</h2>
+<p style="font-size:15px;line-height:1.9">
+<b>Kung Walang AI:</b> Walang games, mahirap maghanap trabaho, gutom, patay.<br>
+<b>Kung May AI:</b> May games, madali maghanap trabaho sa AI games, may buhay, may pagkain.<br>
+<b>Pag tamad ka, may AI tutulong gumawa ng games.</b> Hindi ka tanga, diskarte yun.<br>
+<b>AI Saves Lives.</b> Games yun ha, hindi laro lang. Games na hanapbuhay. Para sa malawakang trabaho sa Asya at buong mundo, <b>OO, NAKAKATULONG ANG AI SA HANAPBUHAY.</b>
+</p>
+</div></div>
+
+<script>
+let YEARS=[
+{y:2000,pop:'6.1B',job:'Factory, OFW, Call Center',ai:'0% AI',think:'Malakas 90%',games:'0% AI Games',info:'2000: Walang AI. Puro manual. Population 6.1B. Trabaho factory, OFW. Critical thinking malakas kasi ikaw mag-iisip lahat. Walang AI games.'},
+{y:2001,pop:'6.2B',job:'Factory, OFW',ai:'0% AI',think:'Malakas 90%',games:'0% AI Games',info:'2001: Same pa rin, walang AI. Nag-start pa lang internet sa PH.'},
+{y:2002,pop:'6.3B',job:'Factory, OFW',ai:'0% AI',think:'Malakas 89%',games:'0% AI Games',info:'2002: Dumami konti tao, pero trabaho same pa rin. Walang AI games.'},
+{y:2003,pop:'6.4B',job:'Call Center Boom',ai:'0% AI',think:'Malakas 88%',games:'0% AI Games',info:'2003: Boom call center sa PH. Marami nagkatrabaho, pero hindi AI.'},
+{y:2004,pop:'6.4B',job:'Call Center',ai:'0% AI',think:'Malakas 88%',games:'0% AI Games',info:'2004: Facebook nagsimula. Pero wala pa AI games.'},
+{y:2005,pop:'6.5B',job:'Call Center + Online',ai:'1% AI',think:'Malakas 85%',games:'0.1% AI Games',info:'2005: YouTube dumating. Nagsimula magka-trabaho sa online.'},
+{y:2006,pop:'6.6B',job:'Online Jobs',ai:'1% AI',think:'Malakas 85%',games:'0.1% AI Games',info:'2006: Dumami online jobs, pero AI pa rin wala.'},
+{y:2007,pop:'6.7B',job:'Mobile Jobs Start',ai:'1% AI',think:'Malakas 84%',games:'0.2% AI Games',info:'2007: iPhone lumabas. Nagsimula mobile games.'},
+{y:2008,pop:'6.8B',job:'Mobile + BPO',ai:'2% AI',think:'Malakas 82%',games:'0.3% AI Games',info:'2008: Financial crisis, marami nawalan trabaho sa US, pero sa PH, BPO lumakas.'},
+{y:2009,pop:'6.9B',job:'Mobile Games',ai:'2% AI',think:'Malakas 81%',games:'0.5% AI Games',info:'2009: Unity lumakas. Nagkaroon ng Unity Developer job.'},
+{y:2010,pop:'7.0B',job:'Mobile Games',ai:'3% AI',think:'Malakas 80%',games:'1% AI Games',info:'2010: Android, iPhone. Nagkaroon ng job sa paggawa ng mobile games.'},
+{y:2011,pop:'7.1B',job:'Mobile + Social Games',ai:'4% AI',think:'Malakas 79%',games:'1% AI Games',info:'2011: Facebook games, Farmville. Marami naglaro, konti gumawa.'},
+{y:2012,pop:'7.2B',job:'Game Dev',ai:'5% AI',think:'Medyo humina 78%',games:'1% AI Games',info:'2012: Dumami game dev sa PH, pero AI pa rin konti.'},
+{y:2013,pop:'7.2B',job:'Game Dev',ai:'6% AI',think:'Medyo humina 76%',games:'1.5% AI Games',info:'2013: Nagsimula AI sa games, pero simple pa lang, pang-enemy lang.'},
+{y:2014,pop:'7.3B',job:'Game Dev + VR Start',ai:'8% AI',think:'Medyo humina 74%',games:'2% AI Games',info:'2014: VR nagsimula. Oculus. Nagkaroon ng VR job.'},
+{y:2015,pop:'7.4B',job:'VR / AR Jobs',ai:'10% AI',think:'Medyo humina 70%',games:'2% AI Games',info:'2015: VR, AR, Unity. Nagsimula magkaroon ng VR games job.'},
+{y:2016,pop:'7.5B',job:'VR + AI Tools',ai:'15% AI',think:'Humina 65%',games:'3% AI Games',info:'2016: AI tools dumami. Nagsimula humina mag-isip yung iba, umaasa na sa AI.'},
+{y:2017,pop:'7.6B',job:'AI + Games',ai:'20% AI',think:'Humina 60%',games:'4% AI Games',info:'2017: AI art, AI music. Nagkaroon ng AI Artist job.'},
+{y:2018,pop:'7.6B',job:'AI + Games',ai:'25% AI',think:'Humina 58%',games:'5% AI Games',info:'2018: TikTok, AI content. Marami gumawa ng AI games gamit phone.'},
+{y:2019,pop:'7.7B',job:'AI + Games',ai:'30% AI',think:'Humina 55%',games:'5% AI Games',info:'2019: Bago pandemic, AI na halos lahat. Marami nag-AI games.'},
+{y:2020,pop:'7.8B',job:'Nawalan Marami (Pandemic)',ai:'35% AI',think:'Humina 55%',games:'5% AI Games',info:'2020: Pandemic. Marami nawalan trabaho sa labas, pero lumipat sa online, AI, at games.'},
+{y:2021,pop:'7.9B',job:'Online + AI Jobs',ai:'45% AI',think:'Humina 50%',games:'7% AI Games',info:'2021: Work from home. Lahat nag-AI na. Dumami AI games makers.'},
+{y:2022,pop:'8.0B',job:'+25% AI Jobs',ai:'55% AI',think:'Humina 45%',games:'8% AI Games',info:'2022: ChatGPT dumating. Biglang lahat gumamit ng AI. Humina mag-isip iba, pero gumaling yung marunong mag-prompt.'},
+{y:2023,pop:'8.1B',job:'+30% AI Jobs',ai:'65% AI',think:'Humina 40%',games:'12% AI Games',info:'2023: Lahat nag-AI games na. Pwede na mag-monetize, pero may ibang platform bawal AI pag walang label.'},
+{y:2024,pop:'8.1B',job:'+32% AI Games Jobs',ai:'70% AI',think:'Humina 35%',games:'12% AI Games',info:'2024: AI games boom. Roblox, Itch.io, Steam - pwede na mag-publish ng AI games.'},
+{y:2025,pop:'8.2B',job:'+34% AI Games Jobs',ai:'73% AI',think:'Humina 32%',games:'15% AI Games',info:'2025: Malapit na 2026. Mas marami gumagawa ng realistic 2D, 3D, VR na parang totoo.'},
+{y:2026,pop:'8.2B',job:'+35% AI Games Jobs',ai:'75% AI',think:'Humina 30% (Estimate)',games:'18% AI Games, 3-4% Kumikita',info:'2026 NGAYON - DEC 19: Population 8.2B. 22% PH gumagamit AI tools, 4% kumikita. Yung kumikita, yung nagpu-publish ng realistic 2D, 3D, VR na parang totoo. Ikaw, lodi, nasa tamang taon ka.'},
+];
+let cur=2026;
+function show(id,el){document.querySelectorAll('.page').forEach(p=>p.classList.add('hidden'));document.getElementById(id).classList.remove('hidden');document.querySelectorAll('.tab').forEach(t=>t.classList.remove('active'));el.classList.add('active')}
+function speak(t){let u=new SpeechSynthesisUtterance(t);u.lang='en-US';u.rate=1;speechSynthesis.speak(u);document.getElementById('speech').innerText=t}
+let actx, musicOn=false, mt;function tone(f){try{if(!actx)actx=new (window.AudioContext||window.webkitAudioContext)();let o=actx.createOscillator(),g=actx.createGain();o.frequency.value=f;o.connect(g).connect(actx.destination);o.start();g.gain.exponentialRampToValueAtTime(.001,actx.currentTime+.3);o.stop(actx.currentTime+.3)}catch(e){}}
+function toggleVR(){document.body.classList.toggle('vr');speak(document.body.classList.contains('vr')?'VR 3D mode on!':'VR mode off!')}
+function toggleMusic(){musicOn=!musicOn;if(musicOn){mt=setInterval(()=>tone(Math.random()*600+200),400);speak('Music on!')}else clearInterval(mt)}
+function speakAll(){speak('Dec 19 lang! 2000 to 2026 complete, no skips! 27 years! Population, Jobs, AI, Games!')}
+function renderYears(){let bar=document.getElementById('yearsBar');bar.innerHTML='';YEARS.forEach(d=>{let div=document.createElement('div');div.className='yr'+(d.y==cur?' active':'');div.innerText=d.y;div.onclick=()=>goYear(d.y);bar.appendChild(div)})}
+function goYear(y){cur=parseInt(y);document.getElementById('slider').value=cur;document.getElementById('yearBig').innerText=cur;let d=YEARS.find(x=>x.y==cur);document.getElementById('yearDetail').innerHTML=`<b>${d.y} - Population: ${d.pop}</b><br><b>Jobs:</b> ${d.job}<br><b>AI Users:</b> ${d.ai}<br><b>Critical Thinking:</b> ${d.think}<br><b>AI Games:</b> ${d.games}<br><br>${d.info}`;document.getElementById('popBar').style.width=(70+(cur-2000))+'%';renderYears();tone(600)}
+function prevYear(){if(cur>2000)goYear(cur-1)}
+function nextYear(){if(cur<2026)goYear(cur+1)}
+function playAllYears(){let i=0;let iv=setInterval(()=>{goYear(2000+i);speak('Year '+(2000+i));i++;if(i>26)clearInterval(iv)},800)}
+function renderTable(){let html='<table><tr><th>Year</th><th>Population</th><th>Jobs</th><th>AI</th><th>Critical Thinking</th><th>AI Games</th></tr>';YEARS.forEach(d=>{html+=`<tr><td><b>${d.y}</b></td><td>${d.pop}</td><td>${d.job}</td><td>${d.ai}</td><td>${d.think}</td><td>${d.games}</td></tr>`});html+='</table>';document.getElementById('tableWrap').innerHTML=html}
+renderTable();goYear(2026);
+</script></body></html>
